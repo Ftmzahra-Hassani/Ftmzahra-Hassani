@@ -1,6 +1,6 @@
 # Hi, I'm FTMZAHRA 👋
 
-Engineering Physics Student | Python Developer | Aspiring Data Scientist
+**Engineering Physics Student | Python Developer | Aspiring Data Scientist**
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white" />
