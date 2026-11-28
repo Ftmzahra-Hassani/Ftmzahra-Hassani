@@ -134,6 +134,9 @@ I'm always interested in learning, sharing ideas, and connecting with people pas
   <a href="https://x.com/ftmzahrahsn">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
   </a>
+  <a href="mailto:Ftmzahra.hasani2007@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 </p>---
 
 ⭐ Always learning, building, experimenting, and improving.
