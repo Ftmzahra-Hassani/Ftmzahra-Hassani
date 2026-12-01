@@ -1,17 +1,21 @@
 # Hi, I'm FTMZAHRA 👋
-
 **Engineering Physics Student | Python Developer | Aspiring Data Scientist**
+
+**✦ A Little About Me**
+
+I'm Zahra — an Engineering Physics student with a curious mind and a passion for exploring the world through technology.
+
+I enjoy connecting ideas from different fields, experimenting with code, and turning complex concepts into meaningful projects.
+
+From Python development and data analysis to machine learning and scientific computing, I'm always curious about what's possible when creativity meets technology.
+
+I don't just enjoy learning how things work; I enjoy discovering what I can build with that knowledge. ✨
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Engineering-Physics-6A5ACD?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Exploring-Machine%20Learning-FF6F00?style=for-the-badge" />
-</p>I'm an Engineering Physics student with a strong interest in programming, software development, and data science.
-
-I enjoy turning ideas into practical applications, solving problems through code, and exploring the intersection of engineering and technology.
-
-Currently building Python projects and expanding my knowledge in data analysis and machine learning.
-
+</p>
 ---
 
 # 🛠️ Technical Skills
