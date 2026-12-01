@@ -1,4 +1,4 @@
-# Hi, I'm FTMZAHRA 👋
+# Hi, I'm ZAHRA 👋
 **Engineering Physics Student | Python Developer | Aspiring Data Scientist**
 
 **✦ A Little About Me**
