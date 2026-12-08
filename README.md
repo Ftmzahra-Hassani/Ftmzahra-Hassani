@@ -6,7 +6,8 @@
   <img src="https://img.shields.io/badge/Engineering-Physics-6A5ACD?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Exploring-Machine%20Learning-FF6F00?style=for-the-badge" />
 </p>
----
+
+
 
 # 🛠️ Technical Skills
 
@@ -47,26 +48,9 @@
 - Exploratory Data Analysis
 
 
-# 📐 Engineering & Technical Design
 
-- AutoCAD
-- Engineering Drawing
-- Technical Drawing
-- 2D Drafting
-- Technical Documentation
-- Measurement & Dimensioning
 
-# 🎨 Design & Productivity
-
-- Microsoft Excel (Advanced)
-- Microsoft Word
-- Microsoft PowerPoint
-- Adobe Photoshop
-- Photography & Photo Editing
-
----
-
-# 🤝 Connect With Me
+# 👩‍💻 Connect With Me
 
 I'm always interested in learning, sharing ideas, and connecting with people passionate about technology, programming, and engineering.
 
