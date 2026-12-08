@@ -1,16 +1,6 @@
 # Hi, I'm ZAHRA 👋
 **Engineering Physics Student | Python Developer | Aspiring Data Scientist**
 
-**✦ A Little About Me**
-
-I'm Zahra — an Engineering Physics student with a curious mind and a passion for exploring the world through technology.
-
-I enjoy connecting ideas from different fields, experimenting with code, and turning complex concepts into meaningful projects.
-
-From Python development and data analysis to machine learning and scientific computing, I'm always curious about what's possible when creativity meets technology.
-
-I don't just enjoy learning how things work; I enjoy discovering what I can build with that knowledge. ✨
-
 <p align="left">
   <img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Engineering-Physics-6A5ACD?style=for-the-badge" />
@@ -73,51 +63,6 @@ I don't just enjoy learning how things work; I enjoy discovering what I can buil
 - Microsoft PowerPoint
 - Adobe Photoshop
 - Photography & Photo Editing
-
----
-
-# 🚀 Featured Projects
-
-Here are some of my selected projects, showcasing my interests in software development, data management, and problem-solving.
-
-💰 Nova – Personal Finance Manager
-
-A Python-based desktop application designed to help users manage personal finances.
-
-Technologies: Python · Tkinter · SQLite
-
-"View Repository →" (https://github.com/Ftmzahra-Hassani/nova-personal-finance-manager)
-
-🧠 DecisionLab – Smart Decision Analysis
-
-A Python desktop application for multi-criteria decision analysis, designed to evaluate alternatives and support structured decision-making.
-
-Technologies: Python · OOP · SQLite
-
-"View Repository →" (https://github.com/Ftmzahra-Hassani/DecisionLab-Smart-Decision-Analysis)
-
----
-
-# 📚 Currently Learning & Exploring
-
-- Advanced Python Programming
-- Data Science & Statistical Analysis
-- Machine Learning
-- Scientific Computing
-- Software Development
-- Database Design
-
----
-
-# 🎯 Areas of Interest
-
-- Python Development
-- Data Science & Machine Learning
-- Artificial Intelligence
-- Software Engineering
-- Engineering & Technology
-- Scientific Computing
-- Data Visualization
 
 ---
 
