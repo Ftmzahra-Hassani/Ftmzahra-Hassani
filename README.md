@@ -22,7 +22,6 @@
 - GUI Application Development
 - File Handling & CSV Processing
 - Problem Solving
-- Basic Web Development
 
 🗄️ Database & Data Management
 
@@ -32,8 +31,6 @@
 </p>- Database Design & Management
 - SQL Fundamentals
 - Data Storage and Processing
-
-📊 Data Science & Machine Learning
 
 <p>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
