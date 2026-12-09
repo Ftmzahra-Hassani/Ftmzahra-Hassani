@@ -38,7 +38,7 @@
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
   <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" />
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-</p>-
+</p>
 
 
 # 👩‍💻 Connect With Me
