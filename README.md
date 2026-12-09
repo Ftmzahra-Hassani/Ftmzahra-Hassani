@@ -38,13 +38,7 @@
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
   <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" />
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-</p>- Data Cleaning & Analysis
-- Data Visualization
-- Statistical Analysis
-- Linear Regression
-- Exploratory Data Analysis
-
-
+</p>-
 
 
 # 👩‍💻 Connect With Me
