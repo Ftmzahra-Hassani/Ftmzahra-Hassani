@@ -40,6 +40,28 @@
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
 </p>
 
+## 🔭 Currently Working On
+
+- 🐍 Improving Python programming skills
+- ⚛️ Exploring Computational Physics
+- 🤖 Learning AI and Machine Learning
+- 📊 Developing Scientific Data Analysis projects
+- 🌌 Exploring physics-based simulations
+
+## 🌱 Currently Learning
+
+- Numerical Methods
+- Scientific Computing
+- Machine Learning Fundamentals
+
+  
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ftmzahra-Hassani&show_icons=true&theme=tokyonight&hide_border=true&count_private=false)
+
+## 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Ftmzahra-Hassani&theme=tokyonight&hide_border=true)
 
 # 👩‍💻 Connect With Me
 
