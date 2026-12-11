@@ -56,20 +56,20 @@
 - Scientific Computing
 - Machine Learning Fundamentals
 
-  
-## 📊 GitHub Statistics 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ftmzahra-Hassani&show_icons=true&theme=tokyonight&hide_border=true)
 
 ## 🚀 Featured Projects
 
 ### 🌌 Black Hole Simulator
 Computational exploration of black hole physics.
+https://github.com/Ftmzahra-Hassani/BlackHole-Simulator
 
 ### 🐍 Python Projects
 Practical applications of Python programming.
+https://github.com/Ftmzahra-Hassani/Double-Pendulum-Chaos-Simulator
 
 ### ⚛️ Scientific Computing
 Exploring numerical methods and computational physics.
+https://github.com/Ftmzahra-Hassani/Quantum-tunneling-simulation
 
 
 ## 🔥 Contribution Streak
