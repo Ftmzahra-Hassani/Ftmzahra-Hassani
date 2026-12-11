@@ -1,5 +1,5 @@
 # Hello,world!👋🏻 Welcome to my GitHub!
-**Engineering Physics Student | Python Developer | Machine Learning Explorer**
+**Engineering Physics Student | Python Developer | AI I & Scientific Computing Enthusiast**
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -40,6 +40,8 @@
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
 </p>
 
+
+
 ## 🔭 Currently Working On
 
 - 🐍 Improving Python programming skills
@@ -55,9 +57,20 @@
 - Machine Learning Fundamentals
 
   
-## 📊 GitHub Statistics
+## 📊 GitHub Statistics 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ftmzahra-Hassani&show_icons=true&theme=tokyonight&hide_border=true)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ftmzahra-Hassani&show_icons=true&theme=tokyonight&hide_border=true&count_private=false)
+## 🚀 Featured Projects
+
+### 🌌 Black Hole Simulator
+Computational exploration of black hole physics.
+
+### 🐍 Python Projects
+Practical applications of Python programming.
+
+### ⚛️ Scientific Computing
+Exploring numerical methods and computational physics.
+
 
 ## 🔥 Contribution Streak
 
