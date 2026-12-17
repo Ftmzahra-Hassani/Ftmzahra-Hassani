@@ -50,13 +50,6 @@
 - 📊 Developing Scientific Data Analysis projects
 - 🌌 Exploring physics-based simulations
 
-## 🌱 Currently Learning
-
-- Numerical Methods
-- Scientific Computing
-- Machine Learning Fundamentals
-
-
 ## 🚀 Featured Projects
 
 ### 🌌 Black Hole Simulator
