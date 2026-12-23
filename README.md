@@ -54,23 +54,35 @@
 # 👩‍💻 Connect With Me
 
 I'm always interested in learning, sharing ideas, and connecting with people passionate about technology, programming, and engineering.
-
+```html
 <p align="left">
-  <a href="https://github.com/Ftmzahra-Hassani">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://t.me/Ftmzahrahsni" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Telegram_2019_Logo.svg" height="45"/>
   </a>
-  <a href="https://www.kaggle.com/ftmzahrahassani">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
-  </a>
-  <a href="https://olio.my/talent/Ftmzahra-Hassani">
-    <img src="https://img.shields.io/badge/Olio-Profile-6A5ACD?style=for-the-badge" />
-  </a>
-  <a href="https://x.com/ftmzahrahsn">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-  <a href="mailto:Ftmzahra.hasani2007@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-</p>
 
+  <a href="https://instagram.com/Ftmzahrahsn" target="_blank">
+    <img src="https://skillicons.dev/icons?i=instagram" height="45"/>
+  </a>
+
+  <a href="mailto:ftmzahra.hasani2007@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="45"/>
+  </a>
+
+  <a href="https://www.linkedin.com/in/ftmzahrahassani" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
+  </a>
+
+  <a href="https://github.com/ftmzahra-hassani" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" height="45"/>
+  </a>
+
+  <a href="https://www.kaggle.com/ftmzahrahassani" target="_blank">
+    <img src="https://skillicons.dev/icons?i=kaggle" height="45"/>
+  </a>
+
+  <a href="https://x.com/ftmzahrahsn" target="_blank">
+    <img src="https://skillicons.dev/icons?i=x" height="45"/>
+  </a>
+</p>
+```
 ⭐ Always learning, building, experimenting, and improving.
