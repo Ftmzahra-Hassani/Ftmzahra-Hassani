@@ -51,38 +51,34 @@
 - 🌌 Exploring physics-based simulations
 
 
-# 👩‍💻 Connect With Me
+## 🌐 Connect With Me
 
 I'm always interested in learning, sharing ideas, and connecting with people passionate about technology, programming, and engineering.
+
 ```html
 <p align="left">
   <a href="https://t.me/Ftmzahrahsni" target="_blank">
     <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Telegram_2019_Logo.svg" height="45"/>
   </a>
-
   <a href="https://instagram.com/Ftmzahrahsn" target="_blank">
     <img src="https://skillicons.dev/icons?i=instagram" height="45"/>
   </a>
-
   <a href="mailto:ftmzahra.hasani2007@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" height="45"/>
   </a>
-
   <a href="https://www.linkedin.com/in/ftmzahrahassani" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
   </a>
-
   <a href="https://github.com/ftmzahra-hassani" target="_blank">
     <img src="https://skillicons.dev/icons?i=github" height="45"/>
   </a>
-
   <a href="https://www.kaggle.com/ftmzahrahassani" target="_blank">
     <img src="https://skillicons.dev/icons?i=kaggle" height="45"/>
   </a>
-
   <a href="https://x.com/ftmzahrahsn" target="_blank">
     <img src="https://skillicons.dev/icons?i=x" height="45"/>
   </a>
 </p>
 ```
-⭐ Always learning, building, experimenting, and improving.
+
+⭐ *Always learning, building, experimenting, and improving.*
