@@ -55,7 +55,7 @@
 
 I'm always interested in learning, sharing ideas, and connecting with people passionate about technology, programming, and engineering.
 
-```html
+
 <p align="left">
   <a href="https://t.me/Ftmzahrahsni" target="_blank">
     <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Telegram_2019_Logo.svg" height="45"/>
@@ -79,6 +79,6 @@ I'm always interested in learning, sharing ideas, and connecting with people pas
     <img src="https://skillicons.dev/icons?i=x" height="45"/>
   </a>
 </p>
-```
+
 
 ⭐ *Always learning, building, experimenting, and improving.*
