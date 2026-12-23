@@ -72,13 +72,15 @@ I'm always interested in learning, sharing ideas, and connecting with people pas
   <a href="https://github.com/ftmzahra-hassani" target="_blank">
     <img src="https://skillicons.dev/icons?i=github" height="45"/>
   </a>
-  <a href="https://www.kaggle.com/ftmzahrahassani" target="_blank">
-    <img src="https://skillicons.dev/icons?i=kaggle" height="45"/>
-  </a>
-  <a href="https://x.com/ftmzahrahsn" target="_blank">
-    <img src="https://skillicons.dev/icons?i=x" height="45"/>
-  </a>
-</p>
+
+
+<a href="https://www.kaggle.com/ftmzahrahassani" target="_blank">
+  <img src="https://cdn.simpleicons.org/kaggle/20BEFF" height="45"/>
+</a>
+<a href="https://x.com/ftmzahrahsn" target="_blank">
+  <img src="https://cdn.simpleicons.org/x/000000" height="45"/>
+</a>
+
 
 
 ⭐ *Always learning, building, experimenting, and improving.*
