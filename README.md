@@ -50,24 +50,6 @@
 - 📊 Developing Scientific Data Analysis projects
 - 🌌 Exploring physics-based simulations
 
-## 🚀 Featured Projects
-
-### 🌌 Black Hole Simulator
-Computational exploration of black hole physics.
-https://github.com/Ftmzahra-Hassani/BlackHole-Simulator
-
-### 🐍 Python Projects
-Practical applications of Python programming.
-https://github.com/Ftmzahra-Hassani/Double-Pendulum-Chaos-Simulator
-
-### ⚛️ Scientific Computing
-Exploring numerical methods and computational physics.
-https://github.com/Ftmzahra-Hassani/Quantum-tunneling-simulation
-
-
-## 🔥 Contribution Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Ftmzahra-Hassani&theme=tokyonight&hide_border=true)
 
 # 👩‍💻 Connect With Me
 
