@@ -68,6 +68,18 @@
 - 📊 Developing Scientific Data Analysis projects
 - 🌌 Exploring physics-based simulations
 
+## 💻 Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,html,cpp,c,mysql" />
+</p>
+
+## 🛠️ Tools & Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,visualstudio,linux" />
+</p>
+
 
 ## 🌐 Connect With Me
 
