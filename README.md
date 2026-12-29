@@ -80,6 +80,13 @@
   <img src="https://skillicons.dev/icons?i=vscode,git,github,visualstudio,linux" />
 </p>
 
+## Certifications
+
+**- CS50's Introduction to Programming with Python (CS50P)**
+  - Issued by: Harvard University
+  - Issued: December 2026
+  - "View Official Certificate" (https://cs50.harvard.edu/certificates/54236507-6f39-472d-949d-237752cc5791)
+
 
 ## 🌐 Connect With Me
 
